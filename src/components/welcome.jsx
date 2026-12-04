@@ -80,7 +80,7 @@ const Welcome = () => {
     <section
       id="welcome"
       className="
-        text-gray-200 flex flex-col justify-center items-center 
+        text-[#FBBF24] flex flex-col justify-center items-center 
         absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2
         select-none px-4
         w-full max-w-[1200px]
