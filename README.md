@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/readme-demo.gif" alt="Animated preview of Avijit Roy’s macOS-inspired developer portfolio" width="100%" />
+  <img src="docs/readme-demo.gif" alt="Animated preview of Avijit Roy’s macOS-inspired developer portfolio" width="100%" />
 </p>
 
 <h1 align="center">Avijit Roy · Frontend Developer</h1>
@@ -29,8 +29,8 @@
 
 This portfolio takes the familiar feel of a computer desktop and turns it into a way to explore a developer’s work. Open the app-style windows to browse projects, skills, articles, photos, a résumé, and contact links.
 
-| 🗂️ Explore work                                                        | 💻 See skills                                                                        | 🖼️ Browse more                                                        |
-| ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | --------------------------------------------------------------------- |
+| 🗂️ Explore work | 💻 See skills | 🖼️ Browse more |
+| --- | --- | --- |
 | Open the project Finder to see selected web projects and design links. | Visit the terminal-inspired skills window and learn about the tools behind the site. | Open the gallery, articles, résumé, or contact windows from the dock. |
 
 ## 🧩 Projects featured
@@ -44,16 +44,16 @@ Design files are linked from the project entries inside the portfolio.
 
 ## 🛠️ Skills and tools in this project
 
-| Skill                             | Where it appears                                                           |
-| --------------------------------- | -------------------------------------------------------------------------- |
-| React and JavaScript              | Building the interactive site from reusable UI components                  |
-| UI development                    | Translating a desktop-inspired visual design into a working web experience |
-| State management with Zustand     | Tracking open windows and their order on the desktop                       |
-| Animation with GSAP               | Adding motion and drag interactions to the interface                       |
-| Styling with Tailwind CSS and CSS | Creating the page layout, app windows, and visual details                  |
-| Frontend tooling                  | Running the development server and creating production builds with Vite    |
-| Quality checks                    | Checking source code with ESLint                                           |
-| Design collaboration              | Keeping Figma design links with the featured projects                      |
+| Skill | Where it appears |
+| --- | --- |
+| React and JavaScript | Building the interactive site from reusable UI components |
+| UI development | Translating a desktop-inspired visual design into a working web experience |
+| State management with Zustand | Tracking open windows and their order on the desktop |
+| Animation with GSAP | Adding motion and drag interactions to the interface |
+| Styling with Tailwind CSS and CSS | Creating the page layout, app windows, and visual details |
+| Frontend tooling | Running the development server and creating production builds with Vite |
+| Quality checks | Checking source code with ESLint |
+| Design collaboration | Keeping Figma design links with the featured projects |
 
 **Other libraries:** Lucide React for icons, React PDF for résumé viewing, and React Tooltip for tooltips.
 
@@ -72,13 +72,13 @@ Open the local address shown in the terminal (usually `http://localhost:5173`).
 
 ### Handy commands
 
-| Command           | Purpose                                                           |
-| ----------------- | ----------------------------------------------------------------- |
-| `npm run dev`     | Start the local development server                                |
-| `npm run build`   | Create the production-ready site in `dist/`                       |
-| `npm run preview` | Preview the production build on your computer                     |
-| `npm run lint`    | Run the ESLint code checks                                        |
-| `npm run deploy`  | Publish the `dist/` folder using the included GitHub Pages script |
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the local development server |
+| `npm run build` | Create the production-ready site in `dist/` |
+| `npm run preview` | Preview the production build on your computer |
+| `npm run lint` | Run the ESLint code checks |
+| `npm run deploy` | Publish the `dist/` folder using the included GitHub Pages script |
 
 ## 🗺️ Where things live
 
