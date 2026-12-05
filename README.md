@@ -1,82 +1,109 @@
-Avijit Roy — macOS-Inspired Developer Portfolio
 <p align="center">
-  <img src="docs/readme-hero.svg" alt="A macOS-inspired portfolio desktop showing projects, skills, and contact apps" width="100%" />
-</p><p align="center">
-  <a href="https://avijitroy.vercel.app/">View the live portfolio</a> ·
-  <a href="https://github.com/developeravijit">GitHub</a> ·
+  <img src="public/readme-demo.gif" alt="Animated preview of Avijit Roy’s macOS-inspired developer portfolio" width="100%" />
+</p>
+
+<h1 align="center">Avijit Roy · Frontend Developer</h1>
+
+<p align="center">
+  An interactive portfolio presented as a desktop-inspired web experience.
+</p>
+
+<p align="center">
+  <a href="https://avijit-macos-portfolio.vercel.app/"><strong>Explore the live portfolio ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/developeravijit">GitHub</a>
+  &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/avijit-roy-22a21a164">LinkedIn</a>
-</p>About this project
-This is a personal portfolio presented as a small desktop environment inspired by macOS. Visitors can open familiar-looking windows to explore projects, read articles, browse a photo gallery, view a résumé, and get in touch.
+</p>
 
-The project demonstrates how a frontend can do more than display static sections: it brings together an interactive interface, reusable React components, shared window state, animation, and responsive styling in one experience.
-What visitors can explore
-- Project Finder — browse featured work, including jewellery, fitness, personal portfolio, and NFT-themed website concepts.
-- Skills terminal — explore the developer skills section through a terminal-inspired window.
-- Articles and gallery — open a Safari-style article view and a photo gallery.
-- Résumé and contact — view the résumé panel and find contact/social links.
-- Desktop interactions — use the dock and menu bar to open apps and move between windows.
-- Visual design — experience a custom desktop background, icons, loading screen, and macOS-inspired controls.
-Skills shown in the project
-Area	Examples in this project
-Frontend development	Building an interactive single-page app with React and JavaScript/JSX
-UI implementation	Turning a desktop-inspired design into reusable components and app windows
-State management	Keeping window visibility, focus/order, and navigation state organized with Zustand
-Animation and interaction	Adding motion and drag behavior with GSAP and GSAP Draggable
-Styling	Creating layouts and visual treatments with Tailwind CSS and CSS
-Asset integration	Using custom images, icons, illustrations, and video backgrounds
-Project tooling	Configuring Vite, ESLint, and deployment scripts
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white" alt="React 19" />
+  <img src="https://img.shields.io/badge/Vite-7-7866E6?style=flat-square&logo=vite&logoColor=white" alt="Vite 7" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-0EA5E9?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4" />
+  <img src="https://img.shields.io/badge/JavaScript-ES_Modules-F0DB4F?style=flat-square&logo=javascript&logoColor=222" alt="JavaScript ES modules" />
+</p>
 
+---
 
-Tools and technologies
-Tool	How it is used here
-React 19	Builds the interface from reusable components
-JavaScript (ES modules)	Application logic and configuration
-Vite	Local development server and production build
-Tailwind CSS 4	Utility-based styling, integrated through the Vite plugin
-GSAP + Draggable	Interface animations and draggable window behavior
-Zustand	Shared state for the desktop windows
-Lucide React	Icon components
-React PDF	PDF viewing support for the résumé window
-React Tooltip	Tooltip interactions
-ESLint	Code quality checks
-Git and GitHub	Source control and project hosting workflow
-Figma	Design files are linked from the project entries in the portfolio
+## ✨ The experience
 
+This portfolio takes the familiar feel of a computer desktop and turns it into a way to explore a developer’s work. Open the app-style windows to browse projects, skills, articles, photos, a résumé, and contact links.
 
-Run it on your computer
-You will need Node.js and npm installed.
+| 🗂️ Explore work                                                        | 💻 See skills                                                                        | 🖼️ Browse more                                                        |
+| ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | --------------------------------------------------------------------- |
+| Open the project Finder to see selected web projects and design links. | Visit the terminal-inspired skills window and learn about the tools behind the site. | Open the gallery, articles, résumé, or contact windows from the dock. |
+
+## 🧩 Projects featured
+
+- **Indiglam** — a jewellery storefront concept with a polished product-focused design. [Visit site](https://indiglam.vercel.app/)
+- **Portfolio** — a personal portfolio website. [Visit site](https://avijitroy.vercel.app/)
+- **FitIn** — a fitness-themed website. [Visit site](https://fitin-fitness.vercel.app/)
+- **NFTX** — an NFT marketplace concept with a dark visual style. [Visit site](https://nftx-art.vercel.app/)
+
+Design files are linked from the project entries inside the portfolio.
+
+## 🛠️ Skills and tools in this project
+
+| Skill                             | Where it appears                                                           |
+| --------------------------------- | -------------------------------------------------------------------------- |
+| React and JavaScript              | Building the interactive site from reusable UI components                  |
+| UI development                    | Translating a desktop-inspired visual design into a working web experience |
+| State management with Zustand     | Tracking open windows and their order on the desktop                       |
+| Animation with GSAP               | Adding motion and drag interactions to the interface                       |
+| Styling with Tailwind CSS and CSS | Creating the page layout, app windows, and visual details                  |
+| Frontend tooling                  | Running the development server and creating production builds with Vite    |
+| Quality checks                    | Checking source code with ESLint                                           |
+| Design collaboration              | Keeping Figma design links with the featured projects                      |
+
+**Other libraries:** Lucide React for icons, React PDF for résumé viewing, and React Tooltip for tooltips.
+
+## 🚀 Run the project locally
+
+Want to try it on your computer? Install [Node.js](https://nodejs.org/) first, then run:
+
+```bash
 git clone https://github.com/developeravijit/macos-portfolio.git
 cd macos-portfolio
 npm install
 npm run dev
-Open the local address printed by Vite in your browser (usually http://localhost:5173).
-Useful commands
-Command	What it does
-npm run dev	Starts the local development server
-npm run build	Creates the production build in dist/
-npm run preview	Serves the production build locally for review
-npm run lint	Checks the project with ESLint
-npm run deploy	Publishes the dist/ folder with the configured gh-pages script
+```
 
+Open the local address shown in the terminal (usually `http://localhost:5173`).
 
-Project layout
+### Handy commands
+
+| Command           | Purpose                                                           |
+| ----------------- | ----------------------------------------------------------------- |
+| `npm run dev`     | Start the local development server                                |
+| `npm run build`   | Create the production-ready site in `dist/`                       |
+| `npm run preview` | Preview the production build on your computer                     |
+| `npm run lint`    | Run the ESLint code checks                                        |
+| `npm run deploy`  | Publish the `dist/` folder using the included GitHub Pages script |
+
+## 🗺️ Where things live
+
+```text
 src/
-├── components/   # Desktop shell, menu bar, dock, background, and welcome screen
-├── windows/      # Finder, gallery, résumé, contact, terminal, and other app windows
-├── constants/    # Portfolio content and desktop/window configuration
-├── store/        # Shared Zustand state
-└── hoc/          # Reusable window wrapper behavior
+├── components/   # Desktop shell, menu bar, dock, and shared interface pieces
+├── windows/      # Portfolio apps such as Finder, Gallery, Resume, and Contact
+├── constants/    # Portfolio content and app configuration
+├── store/        # Shared window state (Zustand)
+└── hoc/          # Reusable window behavior
 public/
-├── images/       # Portfolio images and interface assets
+├── images/       # Photos, project art, and interface images
 ├── icons/        # SVG icons
 ├── videos/       # Background videos
 └── files/        # Résumé PDFs
-docs/             # README banner artwork
-Deployment
-The Vite configuration includes a base path for GitHub Pages and uses / when the VERCEL environment variable is set. The repository also includes a gh-pages deployment command. Choose the deployment target, configure its build settings, and publish the generated dist/ output.
-About the developer
-Avijit Roy is a web developer interested in building polished, interactive web experiences. Explore the portfolio for project details, design links, résumé, and ways to connect.
-- Portfolio: avijitroy.vercel.app
-- GitHub: @developeravijit
-- LinkedIn: Avijit Roy
-<p align="center">Built with React, curiosity, and a macOS-inspired desktop.</p>
+docs/
+└── readme-demo.gif # Animated preview shown at the top of this README
+```
+
+## 🌐 Deployment
+
+The project includes Vercel and GitHub Pages configuration. Vite uses the root path on Vercel and the `/macos-portfolio/` base path for GitHub Pages. The `npm run deploy` command publishes the built `dist/` folder to GitHub Pages.
+
+## 👋 About Avijit
+
+Avijit Roy is a web developer interested in building polished, interactive web experiences. Visit the [portfolio](https://avijit-macos-portfolio.vercel.app/) to explore the work, then connect on [GitHub](https://github.com/developeravijit) or [LinkedIn](https://www.linkedin.com/in/avijit-roy-22a21a164).
+
+<p align="center"><sub>Designed as a desktop. Built for the web.</sub></p>
