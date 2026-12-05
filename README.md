@@ -2,7 +2,7 @@
   <img src="docs/readme-demo.gif" alt="Animated preview of Avijit Roy’s macOS-inspired developer portfolio" width="100%" />
 </p>
 
-<h1 align="center">Avijit Roy · Frontend Developer</h1>
+<h1 align="center">Avijit Roy · Backend Developer</h1>
 
 <p align="center">
   An interactive portfolio presented as a desktop-inspired web experience.
@@ -56,29 +56,6 @@ Design files are linked from the project entries inside the portfolio.
 | Design collaboration | Keeping Figma design links with the featured projects |
 
 **Other libraries:** Lucide React for icons, React PDF for résumé viewing, and React Tooltip for tooltips.
-
-## 🚀 Run the project locally
-
-Want to try it on your computer? Install [Node.js](https://nodejs.org/) first, then run:
-
-```bash
-git clone https://github.com/developeravijit/macos-portfolio.git
-cd macos-portfolio
-npm install
-npm run dev
-```
-
-Open the local address shown in the terminal (usually `http://localhost:5173`).
-
-### Handy commands
-
-| Command | Purpose |
-| --- | --- |
-| `npm run dev` | Start the local development server |
-| `npm run build` | Create the production-ready site in `dist/` |
-| `npm run preview` | Preview the production build on your computer |
-| `npm run lint` | Run the ESLint code checks |
-| `npm run deploy` | Publish the `dist/` folder using the included GitHub Pages script |
 
 ## 🗺️ Where things live
 
